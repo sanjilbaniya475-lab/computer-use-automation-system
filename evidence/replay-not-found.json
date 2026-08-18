@@ -1,0 +1,30 @@
+{
+  "runId": "replay-0ce04703-d38d-468a-9091-3400ebeb7710",
+  "status": "business_outcome",
+  "outcomeCode": "member_not_found",
+  "outputs": {},
+  "executedSteps": [
+    {
+      "stepId": "open-member-search",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 19
+    },
+    {
+      "stepId": "fill-1",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 42
+    },
+    {
+      "stepId": "click-2",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 39
+    }
+  ],
+  "startedAt": "2026-08-18T02:12:32.326Z",
+  "evidenceDir": "evidence/replay/replay-0ce04703-d38d-468a-9091-3400ebeb7710",
+  "capabilityId": "legacy-bank.member-balance.lookup",
+  "finishedAt": "2026-08-18T02:12:32.599Z"
+}

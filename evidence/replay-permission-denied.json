@@ -1,0 +1,39 @@
+{
+  "runId": "replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755",
+  "status": "failure",
+  "outputs": {},
+  "executedSteps": [
+    {
+      "stepId": "open-member-search",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 12
+    },
+    {
+      "stepId": "fill-1",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 49
+    },
+    {
+      "stepId": "click-2",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 51
+    }
+  ],
+  "startedAt": "2026-08-18T02:12:33.573Z",
+  "evidenceDir": "evidence/replay/replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755",
+  "failure": {
+    "kind": "permission_denied",
+    "stepId": "extract-3",
+    "expected": "Stable target matching the recorded locator bundle",
+    "observed": "The application denied permission for this inquiry",
+    "evidencePaths": [
+      "evidence/replay/replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755/run.jsonl",
+      "evidence/replay/replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755/failure.png"
+    ]
+  },
+  "capabilityId": "legacy-bank.member-balance.lookup",
+  "finishedAt": "2026-08-18T02:12:33.904Z"
+}

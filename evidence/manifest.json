@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-08-18T02:12:34.445Z",
+  "target": "local synthetic CoreServ 2000 surface",
+  "discovery": {
+    "runId": "discovery-fd111e96-59dd-4f25-919f-30c45643f345",
+    "provider": "fixture-decision-provider",
+    "evidenceDir": "evidence/fixture-discovery/discovery-fd111e96-59dd-4f25-919f-30c45643f345",
+    "genuineLiveModelRun": false,
+    "note": "This is an actual browser execution using the deterministic offline decision fixture. Run demo:discover with OPENAI_API_KEY to produce the mandatory genuine model evidence."
+  },
+  "replay": {
+    "success": {
+      "runId": "replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54",
+      "status": "success"
+    },
+    "notFound": {
+      "runId": "replay-0ce04703-d38d-468a-9091-3400ebeb7710",
+      "status": "business_outcome",
+      "outcomeCode": "member_not_found"
+    },
+    "transient": {
+      "runId": "replay-8e23b25a-7d51-4752-bed4-65f0c60e809a",
+      "status": "success"
+    },
+    "permissionDenied": {
+      "runId": "replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755",
+      "status": "failure",
+      "failureKind": "permission_denied"
+    }
+  },
+  "handoff": {
+    "state": "AUTOMATION_ACTIVE",
+    "humanActionCount": 1
+  }
+}

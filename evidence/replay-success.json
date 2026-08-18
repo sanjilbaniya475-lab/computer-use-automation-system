@@ -1,0 +1,43 @@
+{
+  "runId": "replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54",
+  "status": "success",
+  "outputs": {
+    "savingsBalance": "1245.67"
+  },
+  "executedSteps": [
+    {
+      "stepId": "open-member-search",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 18
+    },
+    {
+      "stepId": "fill-1",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 41
+    },
+    {
+      "stepId": "click-2",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 51
+    },
+    {
+      "stepId": "extract-3",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 35
+    },
+    {
+      "stepId": "verify-member-detail",
+      "status": "completed",
+      "attempts": 1,
+      "durationMs": 5
+    }
+  ],
+  "startedAt": "2026-08-18T02:12:31.977Z",
+  "evidenceDir": "evidence/replay/replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54",
+  "capabilityId": "legacy-bank.member-balance.lookup",
+  "finishedAt": "2026-08-18T02:12:32.312Z"
+}

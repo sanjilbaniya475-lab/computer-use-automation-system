@@ -1,0 +1,16 @@
+{
+  "runId": "demo-run",
+  "state": "AUTOMATION_ACTIVE",
+  "request": {
+    "reason": "session_expired",
+    "stepId": "search-member"
+  },
+  "operator": "fixture-operator",
+  "humanActions": [
+    {
+      "kind": "click",
+      "target": "Restore session",
+      "at": "2026-08-18T02:12:34.233Z"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "1.0",
+  "capability": {
+    "id": "legacy-bank.member-balance.lookup",
+    "version": "1.0.0",
+    "name": "Look up member savings balance",
+    "description": "Find a synthetic member and return the current savings balance.",
+    "approval": "draft",
+    "app": {
+      "vendor": "Interface Demo",
+      "product": "CoreServ 2000",
+      "variant": "base",
+      "versionRange": ">=1 <2"
+    }
+  },
+  "contract": {
+    "inputs": [
+      {
+        "name": "memberId",
+        "type": "string",
+        "description": "Synthetic six-digit member number",
+        "sensitive": true
+      }
+    ],
+    "outputs": [
+      {
+        "name": "savingsBalance",
+        "type": "currency",
+        "description": "Current synthetic savings balance",
+        "sensitive": true
+      }
+    ],
+    "outcomes": [
+      {
+        "code": "member_not_found",
+        "description": "No member matches the supplied identifier"
+      }
+    ]
+  },
+  "policy": {
+    "id": "local-legacy-bank",
+    "version": "1.0"
+  },
+  "steps": [
+    {
+      "id": "open-member-search",
+      "timeoutMs": 5000,
+      "retries": 1,
+      "risk": "safe",
+      "kind": "navigate",
+      "url": "http://127.0.0.1:4173/legacy/member"
+    },
+    {
+      "id": "fill-1",
+      "timeoutMs": 5000,
+      "retries": 1,
+      "risk": "safe",
+      "kind": "fill",
+      "target": {
+        "surface": "legacy_web",
+        "framePath": [
+          "iframe[name=workspace]"
+        ],
+        "strategies": [
+          {
+            "kind": "structural",
+            "value": "#member_no",
+            "confidence": 0.78
+          },
+          {
+            "kind": "accessibility",
+            "value": "textbox:Member number",
+            "confidence": 0.94
+          },
+          {
+            "kind": "label",
+            "value": "Member number",
+            "confidence": 0.98
+          },
+          {
+            "kind": "visual",
+            "value": "textbox:Member number",
+            "confidence": 0.45
+          },
+          {
+            "kind": "coordinate",
+            "value": "{\"x\":241,\"y\":93,\"width\":234,\"height\":28}",
+            "confidence": 0.15
+          }
+        ],
+        "fingerprint": "c403cfbe8ceea072"
+      },
+      "value": "{{memberId}}"
+    },
+    {
+      "id": "click-2",
+      "timeoutMs": 5000,
+      "retries": 2,
+      "risk": "safe",
+      "kind": "click",
+      "target": {
+        "surface": "legacy_web",
+        "framePath": [
+          "iframe[name=workspace]"
+        ],
+        "strategies": [
+          {
+            "kind": "structural",
+            "value": "button[type=submit]",
+            "confidence": 0.78
+          },
+          {
+            "kind": "accessibility",
+            "value": "button:Find Member",
+            "confidence": 0.94
+          },
+          {
+            "kind": "text",
+            "value": "Find Member",
+            "confidence": 0.72
+          },
+          {
+            "kind": "visual",
+            "value": "button:Find Member",
+            "confidence": 0.45
+          },
+          {
+            "kind": "coordinate",
+            "value": "{\"x\":478.890625,\"y\":93,\"width\":110.90625,\"height\":29}",
+            "confidence": 0.15
+          }
+        ],
+        "fingerprint": "9093673455dc2648"
+      }
+    },
+    {
+      "id": "extract-3",
+      "timeoutMs": 5000,
+      "retries": 1,
+      "risk": "safe",
+      "kind": "extract",
+      "target": {
+        "surface": "legacy_web",
+        "framePath": [
+          "iframe[name=workspace]"
+        ],
+        "strategies": [
+          {
+            "kind": "structural",
+            "value": "[data-field=\"savings-balance\"]",
+            "confidence": 0.99
+          },
+          {
+            "kind": "accessibility",
+            "value": "cell:Savings balance",
+            "confidence": 0.94
+          },
+          {
+            "kind": "visual",
+            "value": "cell:Savings balance",
+            "confidence": 0.45
+          },
+          {
+            "kind": "coordinate",
+            "value": "{\"x\":230.5,\"y\":298.5,\"width\":810,\"height\":33}",
+            "confidence": 0.15
+          }
+        ],
+        "fingerprint": "382cfda493d9f7c2"
+      },
+      "output": "savingsBalance",
+      "parser": "currency"
+    },
+    {
+      "id": "verify-member-detail",
+      "timeoutMs": 5000,
+      "retries": 1,
+      "risk": "safe",
+      "kind": "checkpoint",
+      "target": {
+        "surface": "legacy_web",
+        "framePath": [
+          "iframe[name=workspace]"
+        ],
+        "strategies": [
+          {
+            "kind": "structural",
+            "value": "[data-field=\"savings-balance\"]",
+            "confidence": 0.99
+          },
+          {
+            "kind": "accessibility",
+            "value": "cell:Savings balance",
+            "confidence": 0.94
+          },
+          {
+            "kind": "visual",
+            "value": "cell:Savings balance",
+            "confidence": 0.45
+          },
+          {
+            "kind": "coordinate",
+            "value": "{\"x\":230.5,\"y\":298.5,\"width\":810,\"height\":33}",
+            "confidence": 0.15
+          }
+        ],
+        "fingerprint": "382cfda493d9f7c2"
+      },
+      "expected": "Savings balance"
+    }
+  ],
+  "provenance": {
+    "discoveryRunId": "discovery-fd111e96-59dd-4f25-919f-30c45643f345",
+    "model": "fixture-decision-provider",
+    "createdAt": "2026-08-18T02:12:31.862Z",
+    "observationHash": "sha256:1f2ceb13aa869cb619e52ba75ceb9bfa92115ab60fa4c90da83a0780dd9cdaae"
+  }
+}

@@ -1,0 +1,7 @@
+{"runId":"replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54","type":"replay_started","detail":{"capabilityId":"legacy-bank.member-balance.lookup","inputNames":["memberId"]},"at":"2026-08-18T02:12:32.151Z"}
+{"runId":"replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54","type":"step_completed","stepId":"open-member-search","detail":{"kind":"navigate","attempts":1},"at":"2026-08-18T02:12:32.169Z"}
+{"runId":"replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54","type":"step_completed","stepId":"fill-1","detail":{"kind":"fill","attempts":1},"at":"2026-08-18T02:12:32.212Z"}
+{"runId":"replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54","type":"step_completed","stepId":"click-2","detail":{"kind":"click","attempts":1},"at":"2026-08-18T02:12:32.271Z"}
+{"runId":"replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54","type":"step_completed","stepId":"extract-3","detail":{"kind":"extract","attempts":1},"at":"2026-08-18T02:12:32.306Z"}
+{"runId":"replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54","type":"step_completed","stepId":"verify-member-detail","detail":{"kind":"checkpoint","attempts":1},"at":"2026-08-18T02:12:32.311Z"}
+{"runId":"replay-9c8f712b-b6da-40ed-8128-14a6cbd07a54","type":"replay_completed","detail":{"outputNames":["savingsBalance"]},"at":"2026-08-18T02:12:32.312Z"}

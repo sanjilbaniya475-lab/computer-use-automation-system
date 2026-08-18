@@ -1,0 +1,5 @@
+{"runId":"replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755","type":"replay_started","detail":{"capabilityId":"legacy-bank.member-balance.lookup","inputNames":["memberId"]},"at":"2026-08-18T02:12:33.708Z"}
+{"runId":"replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755","type":"step_completed","stepId":"open-member-search","detail":{"kind":"navigate","attempts":1},"at":"2026-08-18T02:12:33.720Z"}
+{"runId":"replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755","type":"step_completed","stepId":"fill-1","detail":{"kind":"fill","attempts":1},"at":"2026-08-18T02:12:33.769Z"}
+{"runId":"replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755","type":"step_completed","stepId":"click-2","detail":{"kind":"click","attempts":1},"at":"2026-08-18T02:12:33.820Z"}
+{"runId":"replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755","type":"run_failed","stepId":"extract-3","detail":{"kind":"permission_denied","observed":"The application denied permission for this inquiry","screenshotPath":"evidence/replay/replay-3c740a1d-0ab4-40a7-981b-12cdfa08d755/failure.png"},"at":"2026-08-18T02:12:33.903Z"}
